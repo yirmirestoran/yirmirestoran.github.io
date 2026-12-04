@@ -403,7 +403,8 @@
             "gluten"
           ],
           "traceWarning": "",
-          "id": "ara-sicaklar--kokorec"
+          "id": "ara-sicaklar--kokorec",
+          "hidden": true
         },
         {
           "name": "Limonlu Sac Kavurma",
