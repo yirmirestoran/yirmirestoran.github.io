@@ -110,8 +110,7 @@
           ],
           "traceWarning": "",
           "id": "mezeler--ahtapot-hibes",
-          "image": "images/ahtapot-hibes-mur5s3xu.jpg",
-          "hidden": true
+          "image": "images/ahtapot-hibes-mur5s3xu.jpg"
         },
         {
           "name": "Atom",
@@ -330,8 +329,7 @@
             "molluscs"
           ],
           "traceWarning": "",
-          "id": "ara-sicaklar--cibesli-ahtapot",
-          "hidden": true
+          "id": "ara-sicaklar--cibesli-ahtapot"
         },
         {
           "name": "Portakallı Karides",
@@ -405,8 +403,7 @@
             "gluten"
           ],
           "traceWarning": "",
-          "id": "ara-sicaklar--kokorec",
-          "hidden": true
+          "id": "ara-sicaklar--kokorec"
         },
         {
           "name": "Limonlu Sac Kavurma",
