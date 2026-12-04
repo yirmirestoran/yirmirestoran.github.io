@@ -110,7 +110,8 @@
           ],
           "traceWarning": "",
           "id": "mezeler--ahtapot-hibes",
-          "image": "images/ahtapot-hibes-mur5s3xu.jpg"
+          "image": "images/ahtapot-hibes-mur5s3xu.jpg",
+          "hidden": true
         },
         {
           "name": "Atom",
@@ -329,7 +330,8 @@
             "molluscs"
           ],
           "traceWarning": "",
-          "id": "ara-sicaklar--cibesli-ahtapot"
+          "id": "ara-sicaklar--cibesli-ahtapot",
+          "hidden": true
         },
         {
           "name": "Portakallı Karides",
