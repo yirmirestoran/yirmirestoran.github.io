@@ -1169,7 +1169,8 @@
           "id": "sarap--yeni-urun-11"
         }
       ],
-      "cover": "images/kapak-sarap-mwxznarp.jpg"
+      "cover": "images/kapak-sarap-mwxznarp.jpg",
+      "hidden": true
     }
   ],
   "campaigns": [],
