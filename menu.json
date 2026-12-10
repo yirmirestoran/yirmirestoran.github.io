@@ -1056,7 +1056,7 @@
       "items": [
         {
           "name": "Hanchalar Rose 75 CL",
-          "price": "2.000 TL",
+          "price": "1.500 TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1074,11 +1074,12 @@
           "allergens": [],
           "traceWarning": "",
           "id": "sarap--yeni-urun-2",
-          "image": "images/hanchalar-syrah-ficili-75-cl-mwxznv5k.jpg"
+          "image": "images/hanchalar-syrah-ficili-75-cl-mwxznv5k.jpg",
+          "hidden": true
         },
         {
           "name": "Hanchalar 9 Tat 50 CL",
-          "price": "2.300 Tl",
+          "price": "1.500 Tl",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1107,7 +1108,8 @@
           "allergens": [],
           "traceWarning": "",
           "id": "sarap--yeni-urun-5",
-          "image": "images/arti-sauvignon-blanc-75-cl-mwxzsq9f.jpg"
+          "image": "images/arti-sauvignon-blanc-75-cl-mwxzsq9f.jpg",
+          "hidden": true
         },
         {
           "name": "Selection Narince-Emir 75 CL ",
@@ -1127,7 +1129,8 @@
           "calorieEstimated": true,
           "allergens": [],
           "traceWarning": "",
-          "id": "sarap--yeni-urun-7"
+          "id": "sarap--yeni-urun-7",
+          "hidden": true
         },
         {
           "name": "L Cabarnet Merlot 75 CL ",
@@ -1137,7 +1140,8 @@
           "calorieEstimated": true,
           "allergens": [],
           "traceWarning": "",
-          "id": "sarap--yeni-urun-8"
+          "id": "sarap--yeni-urun-8",
+          "hidden": true
         },
         {
           "name": "Vinis Beyaz 75 CL ",
@@ -1151,7 +1155,7 @@
         },
         {
           "name": "Vinis Rose 75 CL ",
-          "price": "2.000 TL",
+          "price": "1.250 TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1167,11 +1171,11 @@
           "calorieEstimated": true,
           "allergens": [],
           "traceWarning": "",
-          "id": "sarap--yeni-urun-11"
+          "id": "sarap--yeni-urun-11",
+          "hidden": true
         }
       ],
-      "cover": "images/kapak-sarap-mwxznarp.jpg",
-      "hidden": true
+      "cover": "images/kapak-sarap-mwxznarp.jpg"
     }
   ],
   "campaigns": [],
