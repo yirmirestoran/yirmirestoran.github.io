@@ -1173,6 +1173,26 @@
           "traceWarning": "",
           "id": "sarap--yeni-urun-11",
           "hidden": true
+        },
+        {
+          "name": "Hanchalar öküzgözü syrah",
+          "price": "1.500 TL",
+          "description": "",
+          "calories": "",
+          "calorieEstimated": true,
+          "allergens": [],
+          "traceWarning": "",
+          "id": "sarap--yeni-urun-12"
+        },
+        {
+          "name": "Hanchalar çal karası ",
+          "price": "1.500 TL ",
+          "description": "",
+          "calories": "",
+          "calorieEstimated": true,
+          "allergens": [],
+          "traceWarning": "",
+          "id": "sarap--yeni-urun-13"
         }
       ],
       "cover": "images/kapak-sarap-mwxznarp.jpg"
