@@ -38,16 +38,17 @@
       "subtitle": "Ege'nin bereketi, mevsimin en taze halleri.",
       "items": [
         {
-          "name": "Köz Kapya Humus",
+          "name": "Trüf Ezmeli Humus",
           "price": "320 TL",
-          "description": "Çıtır nohut, nane yağı",
+          "description": "Trüf ezmesi, karamelize armut, acı yağ",
           "calories": "300",
           "calorieEstimated": true,
           "allergens": [
             "sesame"
           ],
           "traceWarning": "",
-          "id": "mezeler--koz-kapya-humus"
+          "id": "mezeler--koz-kapya-humus",
+          "image": "images/trufe-ezmeli-humus-mxhm3hri.jpg"
         },
         {
           "name": "Zeytinyağlı Enginar",
