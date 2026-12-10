@@ -1203,6 +1203,16 @@
           "allergens": [],
           "traceWarning": "",
           "id": "sarap--yeni-urun-14"
+        },
+        {
+          "name": "Kadeh ( kırmızı beyaz Rose)",
+          "price": "600 TL",
+          "description": "",
+          "calories": "",
+          "calorieEstimated": true,
+          "allergens": [],
+          "traceWarning": "",
+          "id": "sarap--yeni-urun-15"
         }
       ],
       "cover": "images/kapak-sarap-mwxznarp.jpg"
