@@ -1701,6 +1701,8 @@ body.locked{background-color:#a8844f;background-image:radial-gradient(70% 55% at
         '<div class="field"><label>Kategori adı</label><input data-f="title" value="' + esc(cat.title) + '"></div>' +
         '<div class="field"><label>Alt başlık</label><input data-f="subtitle" value="' + esc(cat.subtitle) + '"></div>' +
         '<div class="field"><label>Set / tabak fiyatı (isteğe bağlı)</label><input data-f="setPrice" value="' + esc(cat.setPrice) + '" placeholder="ör. 5 Meze · 675 TL"></div>' +
+        '<div class="field"><label>Menüde görünmeye başlasın (boş: hemen)</label><input type="datetime-local" data-f="from" value="' + esc(cat.from) + '"></div>' +
+        '<div class="field"><label>Menüden kalksın (boş: hiç)</label><input type="datetime-local" data-f="to" value="' + esc(cat.to) + '"></div>' +
         '<div class="field"><label>Menüde görünüm</label><select data-f="layout">' +
           '<option value=""' + (!cat.layout ? ' selected' : '') + '>Otomatik (' + (auto === 'cards' ? 'fotoğraflı kart' : 'liste') + ')</option>' +
           '<option value="cards"' + (cat.layout === 'cards' ? ' selected' : '') + '>Fotoğraflı kartlar</option>' +

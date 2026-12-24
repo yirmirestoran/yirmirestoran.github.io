@@ -800,7 +800,7 @@ body.no-scroll .social{opacity:0;pointer-events:none}
     .catch(() => { $('#sections').innerHTML = '<div class="loading">Menü yüklenemedi. Lütfen sayfayı yenileyin.</div>'; })
     .finally(() => setTimeout(() => { $('#intro').classList.add('done'); document.body.classList.remove('no-scroll'); }, Math.max(0, 1800 - (Date.now() - introStart))));
 
-  function visibleCats(){ return DATA.categories.filter(c => !c.hidden && c.items.some(i => !i.hidden)); }
+  function visibleCats(){ return DATA.categories.filter(c => !c.hidden && C.categoryOpen(c) && c.items.some(i => !i.hidden)); }
   function activeCampaigns(n){ return DATA.campaigns.map(c => ({c, st: C.campaignState(c, n)})); }
 
   // Logo: panelden yüklenen görsel (şeffaf PNG) varsa o, yoksa parlayan el yazısı "Yirmi" + kavis + şehir
@@ -1094,7 +1094,8 @@ body.no-scroll .social{opacity:0;pointer-events:none}
       s.badge = C.eventType(s.src).icon + ' ' + s.badge;
       s.go = 'events'; s.button = 'Davetleri Gör';
     }
-    if(s.kind === 'ann'){ s.go = 'menu'; if(s.link) s.button = s.button || 'Detaylar'; }
+    // Duyuru bir menü kategorisine bağlıysa (ör. Yılbaşı Menüsü) "Menüye Göz At" doğrudan o kategoriye götürür
+    if(s.kind === 'ann'){ s.go = s.src && s.src.cat ? 'cat:' + s.src.cat : 'menu'; if(s.link) s.button = s.button || 'Detaylar'; }
     return s;
   }
   function allSlides(n, forPopup){
@@ -1329,8 +1330,8 @@ body.no-scroll .social{opacity:0;pointer-events:none}
     const go = e.target.closest('[data-pop-go]');
     if(go){
       closeLayer();
-      const target = {deals: '#deals', events: '#events'}[go.dataset.popGo];
-      setTimeout(() => { const t = (target && !$(target).hidden) ? $(target) : $('#menu'); t.scrollIntoView({behavior:'smooth'}); }, 80);
+      const g = go.dataset.popGo, target = g.startsWith('cat:') ? '#c-' + CSS.escape(g.slice(4)) : {deals: '#deals', events: '#events'}[g];
+      setTimeout(() => { const el = target && $(target), t = el && !el.hidden ? el : $('#menu'); t.scrollIntoView({behavior:'smooth'}); }, 80);
       return;
     }
     const pi = e.target.closest('[data-poster-i]');

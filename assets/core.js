@@ -335,6 +335,12 @@
     if(f != null && n.wall < f) return 'scheduled';
     return 'live';
   }
+  // Kategori isteğe bağlı tarih aralığında görünür (ör. yılbaşı menüsü): from / to "YYYY-MM-DDTHH:MM", Türkiye saati
+  function categoryOpen(c, n){
+    n = n || now();
+    const f = parseWall(c.from), t = parseWall(c.to);
+    return !(t != null && n.wall >= t) && !(f != null && n.wall < f);
+  }
   function newAnnouncement(){
     return {id: 'd' + Date.now().toString(36), title: 'Yeni duyuru', text: '', image: '', link: '', button: '',
       from: '', to: '', published: true, popup: true};
@@ -572,7 +578,7 @@
     now, setNowOverride, parseWall, parseHM, hm,
     campaignState, describeSchedule, campaignTargets, applyDiscount, discountLabel, priceInfo, formatCountdown, newCampaign,
     campaignOnDay, EVENT_TYPES, eventType, eventDays, eventWindow, upcomingEvents, newEvent,
-    announcementState, newAnnouncement, posterSlides, posterInfo, mapsUrl, SOCIALS, socialLinks,
+    categoryOpen, announcementState, newAnnouncement, posterSlides, posterInfo, mapsUrl, SOCIALS, socialLinks,
     openState, chefInfo, isDefaultChefPhoto,
     SPECIAL_DAYS, RELIGIOUS_DAYS, specialDay, upcomingSpecialDays, todayStr
   };
