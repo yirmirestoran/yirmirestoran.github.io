@@ -40,22 +40,102 @@
       "from": "2026-12-24T00:00",
       "to": "2027-01-01T04:00",
       "items": [
-        {"name": "Tuzda Pişmiş Kişniş Tohumlu Kürdan Palamut", "price": "", "description": "Karşılama"},
-        {"name": "Shot Aslan Sütü", "price": "", "description": "Karşılama · ya da Nar ve Hibiskus Şerbeti"},
-        {"name": "Ballı Lor Peyniri", "price": "", "description": "Başlangıç · Bal, yeşillikler, tuz"},
-        {"name": "Ezine ve Tulum Peyniri", "price": "", "description": "Başlangıç · Küp"},
-        {"name": "Bruschetta", "price": "", "description": "Başlangıç · Trüflü humus, mantar duxelle"},
-        {"name": "Zencefilli Fava", "price": "", "description": "Meze · Limon havyarı"},
-        {"name": "Köz Biber Ezmesi", "price": "", "description": "Meze · Fındık chimichurri, acılı grissini"},
-        {"name": "Yoğurtlu Köz Patlıcan", "price": "", "description": "Meze · Kimyon yağı, peynir cipsi"},
-        {"name": "Confit Pancar", "price": "", "description": "Meze · Labneli pancar kreması, ayva reçeli"},
-        {"name": "Mantar Borani", "price": "", "description": "Meze · Fesleğenli yoğurt, isli susam"},
-        {"name": "Zeytinyağlı Enginar", "price": "", "description": "Meze · Narenciye sos"},
-        {"name": "Peynirli Roka Salatası", "price": "", "description": "Salata · Çoban peyniri, roka kreması"},
-        {"name": "İspanyol Böreği Empanada", "price": "", "description": "Ara sıcak · Chimichurri sos ile"},
-        {"name": "Dana Brisket", "price": "", "description": "Ana yemek · Kestaneli patates kreması, sotelenmiş mevsim sebzeleri, jus sos"},
-        {"name": "Tuzlu Karamelli Kazandibi", "price": "", "description": "Tatlı"},
-        {"name": "İçecek seçeneği", "price": "", "description": "1 kadeh rakı ya da 1 kadeh şarap ya da 1 şişe bira ya da meşrubat · Çerez ve meyve ikramımızdır"}
+        {
+          "name": "Tuzda Pişmiş Kişniş Tohumlu Kürdan Palamut",
+          "price": "",
+          "description": "Karşılama",
+          "id": "yilbasi-menusu--tuzda-pismis-kisnis-tohumlu-kurdan-palamut"
+        },
+        {
+          "name": "Shot Aslan Sütü",
+          "price": "",
+          "description": "Karşılama · ya da Nar ve Hibiskus Şerbeti",
+          "id": "yilbasi-menusu--shot-aslan-sutu"
+        },
+        {
+          "name": "Ballı Lor Peyniri",
+          "price": "",
+          "description": "Başlangıç · Bal, yeşillikler, tuz",
+          "id": "yilbasi-menusu--balli-lor-peyniri"
+        },
+        {
+          "name": "Ezine ve Tulum Peyniri",
+          "price": "",
+          "description": "Başlangıç · Küp",
+          "id": "yilbasi-menusu--ezine-ve-tulum-peyniri"
+        },
+        {
+          "name": "Bruschetta",
+          "price": "",
+          "description": "Başlangıç · Trüflü humus, mantar duxelle",
+          "id": "yilbasi-menusu--bruschetta"
+        },
+        {
+          "name": "Zencefilli Fava",
+          "price": "",
+          "description": "Meze · Limon havyarı",
+          "id": "yilbasi-menusu--zencefilli-fava"
+        },
+        {
+          "name": "Köz Biber Ezmesi",
+          "price": "",
+          "description": "Meze · Fındık chimichurri, acılı grissini",
+          "id": "yilbasi-menusu--koz-biber-ezmesi"
+        },
+        {
+          "name": "Yoğurtlu Köz Patlıcan",
+          "price": "",
+          "description": "Meze · Kimyon yağı, peynir cipsi",
+          "id": "yilbasi-menusu--yogurtlu-koz-patlican"
+        },
+        {
+          "name": "Confit Pancar",
+          "price": "",
+          "description": "Meze · Labneli pancar kreması, ayva reçeli",
+          "id": "yilbasi-menusu--confit-pancar"
+        },
+        {
+          "name": "Mantar Borani",
+          "price": "",
+          "description": "Meze · Fesleğenli yoğurt, isli susam",
+          "id": "yilbasi-menusu--mantar-borani"
+        },
+        {
+          "name": "Zeytinyağlı Enginar",
+          "price": "",
+          "description": "Meze · Narenciye sos",
+          "id": "yilbasi-menusu--zeytinyagli-enginar"
+        },
+        {
+          "name": "Peynirli Roka Salatası",
+          "price": "",
+          "description": "Salata · Çoban peyniri, roka kreması",
+          "id": "yilbasi-menusu--peynirli-roka-salatasi"
+        },
+        {
+          "name": "İspanyol Böreği Empanada",
+          "price": "",
+          "description": "Ara sıcak · Chimichurri sos ile",
+          "id": "yilbasi-menusu--ispanyol-boregi-empanada"
+        },
+        {
+          "name": "Dana Brisket",
+          "price": "",
+          "description": "Ana yemek · Kestaneli patates kreması, sotelenmiş mevsim sebzeleri, jus sos",
+          "id": "yilbasi-menusu--dana-brisket"
+        },
+        {
+          "name": "Tuzlu Karamelli Kazandibi",
+          "price": "",
+          "description": "Tatlı",
+          "id": "yilbasi-menusu--tuzlu-karamelli-kazandibi"
+        },
+        {
+          "name": "İçecek seçeneği",
+          "price": "",
+          "description": "1 kadeh rakı ya da 1 kadeh şarap ya da 1 şişe bira ya da meşrubat · Çerez ve meyve ikramımızdır",
+          "id": "yilbasi-menusu--icecek-secenegi"
+        }
       ]
     },
     {
@@ -1253,22 +1333,6 @@
       "title": "Yılbaşı Menüsü",
       "text": "Yeni yıla birlikte girelim. 31 Aralık akşamı karşılamadan tatlıya özel yılbaşı menümüz ve içecek seçenekleriyle sizi bekliyoruz; yerinizi şimdiden ayırtın.",
       "image": "images/afis-yilbasi-menusu-kapak-mx2027a.jpg",
-      "link": "",
-      "button": "",
-      "from": "2026-12-24T00:00",
-      "to": "2027-01-01T04:00",
-      "published": true,
-      "popup": true,
-      "when": "31 Aralık 2026 Perşembe",
-      "phone": "0530 338 31 20",
-      "whatsapp": true
-    },
-    {
-      "id": "dyilbasi2027b",
-      "cat": "yilbasi-menusu",
-      "title": "Yılbaşı Menüsü · 31 Aralık",
-      "text": "Karşılama, başlangıçlar, mezeler, salata, ara sıcak, Dana Brisket ve Tuzlu Karamelli Kazandibi. İçecek olarak 1 kadeh rakı ya da 1 kadeh şarap ya da 1 şişe bira ya da meşrubat; çerez ve meyve ikramımızdır.",
-      "image": "images/afis-yilbasi-menusu-mx2027b.jpg",
       "link": "",
       "button": "",
       "from": "2026-12-24T00:00",
