@@ -1222,6 +1222,36 @@
   "events": [],
   "announcements": [
     {
+      "id": "dyilbasi2027a",
+      "title": "Yılbaşı Menüsü",
+      "text": "Yeni yıla birlikte girelim. 31 Aralık akşamı karşılamadan tatlıya özel yılbaşı menümüz ve içecek seçenekleriyle sizi bekliyoruz; yerinizi şimdiden ayırtın.",
+      "image": "images/afis-yilbasi-menusu-kapak-mx2027a.jpg",
+      "link": "",
+      "button": "",
+      "from": "2026-12-24T00:00",
+      "to": "2027-01-01T04:00",
+      "published": true,
+      "popup": true,
+      "when": "31 Aralık 2026 Perşembe",
+      "phone": "0530 338 31 20",
+      "whatsapp": true
+    },
+    {
+      "id": "dyilbasi2027b",
+      "title": "Yılbaşı Menüsü · 31 Aralık",
+      "text": "Karşılama, başlangıçlar, mezeler, salata, ara sıcak, Dana Brisket ve Tuzlu Karamelli Kazandibi. İçecek olarak 1 kadeh rakı ya da 1 kadeh şarap ya da 1 şişe bira ya da meşrubat; çerez ve meyve ikramımızdır.",
+      "image": "images/afis-yilbasi-menusu-mx2027b.jpg",
+      "link": "",
+      "button": "",
+      "from": "2026-12-24T00:00",
+      "to": "2027-01-01T04:00",
+      "published": true,
+      "popup": true,
+      "when": "31 Aralık 2026 Perşembe",
+      "phone": "0530 338 31 20",
+      "whatsapp": true
+    },
+    {
       "id": "dmw84ilqc",
       "title": "Bizi Instagram’da takip edin",
       "text": "Etkinlikler, yeni lezzetler ve sürprizlerden ilk siz haberdar olun.",
