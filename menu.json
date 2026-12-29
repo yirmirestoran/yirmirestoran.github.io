@@ -231,7 +231,8 @@
             "nuts"
           ],
           "traceWarning": "",
-          "id": "mezeler--atom"
+          "id": "mezeler--atom",
+          "image": "images/atom-qr1229.jpg"
         },
         {
           "name": "Mantar Borani",
@@ -244,7 +245,8 @@
             "sesame"
           ],
           "traceWarning": "",
-          "id": "mezeler--mantar-borani"
+          "id": "mezeler--mantar-borani",
+          "image": "images/mantar-borani-qr1229.jpg"
         },
         {
           "name": "Kinzi Avokado",
@@ -254,7 +256,8 @@
           "calorieEstimated": true,
           "allergens": [],
           "traceWarning": "",
-          "id": "mezeler--kinzi-avokado"
+          "id": "mezeler--kinzi-avokado",
+          "image": "images/kinzi-avokado-qr1229.jpg"
         },
         {
           "name": "Levrek Marin",
@@ -281,7 +284,8 @@
             "nuts"
           ],
           "traceWarning": "",
-          "id": "mezeler--koz-biber-ezmesi"
+          "id": "mezeler--koz-biber-ezmesi",
+          "image": "images/koz-biber-ezmesi-qr1229.jpg"
         },
         {
           "name": "Yoğurtlu Semizotu",
@@ -316,7 +320,8 @@
             "milk"
           ],
           "traceWarning": "",
-          "id": "mezeler--yogurtlu-koz-patlican"
+          "id": "mezeler--yogurtlu-koz-patlican",
+          "image": "images/yogurtlu-koz-patlican-qr1229.jpg"
         },
         {
           "name": "Babagannuş",
@@ -355,7 +360,8 @@
           "calorieEstimated": true,
           "allergens": [],
           "traceWarning": "",
-          "id": "mezeler--saksuka"
+          "id": "mezeler--saksuka",
+          "image": "images/saksuka-qr1229.jpg"
         },
         {
           "name": "Deniz Fasulyesi",
@@ -367,7 +373,8 @@
             "sulfites"
           ],
           "traceWarning": "",
-          "id": "mezeler--deniz-fasulyesi"
+          "id": "mezeler--deniz-fasulyesi",
+          "image": "images/deniz-fasulyesi-qr1229.jpg"
         },
         {
           "name": "Güllü Kuru Cacık",
@@ -412,7 +419,8 @@
             "milk"
           ],
           "traceWarning": "",
-          "id": "ara-sicaklar--ege-ot-kavurma"
+          "id": "ara-sicaklar--ege-ot-kavurma",
+          "image": "images/ege-ot-kavurma-qr1229.jpg"
         },
         {
           "name": "Otlu Yaprak Ciğer",
@@ -424,7 +432,8 @@
             "gluten"
           ],
           "traceWarning": "",
-          "id": "ara-sicaklar--otlu-yaprak-ciger"
+          "id": "ara-sicaklar--otlu-yaprak-ciger",
+          "image": "images/otlu-yaprak-ciger-qr1229.jpg"
         },
         {
           "name": "Cibesli Ahtapot",
@@ -450,7 +459,7 @@
           ],
           "traceWarning": "",
           "id": "ara-sicaklar--portakalli-karides",
-          "image": "images/portakalli-karides-mvjodirw.jpg"
+          "image": "images/portakalli-karides-qr1229.jpg"
         },
         {
           "name": "Yaprak Bonfile",
@@ -461,7 +470,7 @@
           "allergens": [],
           "traceWarning": "",
           "id": "ara-sicaklar--yaprak-bonfile",
-          "image": "images/yaprak-bonfile-mvjodflo.jpg"
+          "image": "images/yaprak-bonfile-qr1229.jpg"
         },
         {
           "name": "Ördek Tandır",
@@ -473,7 +482,8 @@
             "gluten"
           ],
           "traceWarning": "",
-          "id": "ara-sicaklar--ordek-tandir"
+          "id": "ara-sicaklar--ordek-tandir",
+          "image": "images/ordek-tandir-qr1229.jpg"
         },
         {
           "name": "Karides Tava",
@@ -486,7 +496,7 @@
           ],
           "traceWarning": "",
           "id": "ara-sicaklar--karides-tava",
-          "image": "images/karides-tava-mvjodohz.jpg"
+          "image": "images/karides-tava-qr1229.jpg"
         },
         {
           "name": "Bostan Patlıcan",
@@ -498,7 +508,8 @@
             "milk"
           ],
           "traceWarning": "",
-          "id": "ara-sicaklar--bostan-patlican"
+          "id": "ara-sicaklar--bostan-patlican",
+          "image": "images/bostan-patlican-qr1229.jpg"
         },
         {
           "name": "Kokoreç",
@@ -510,7 +521,8 @@
             "gluten"
           ],
           "traceWarning": "",
-          "id": "ara-sicaklar--kokorec"
+          "id": "ara-sicaklar--kokorec",
+          "image": "images/kokorec-qr1229.jpg"
         },
         {
           "name": "Limonlu Sac Kavurma",
@@ -521,7 +533,7 @@
           "allergens": [],
           "traceWarning": "",
           "id": "ara-sicaklar--limonlu-sac-kavurma",
-          "image": "images/limonlu-sac-kavurma-mvjodty3.jpg"
+          "image": "images/limonlu-sac-kavurma-qr1229.jpg"
         },
         {
           "name": "Meyhane Klasiği",
@@ -531,7 +543,8 @@
           "calorieEstimated": true,
           "allergens": [],
           "traceWarning": "",
-          "id": "ara-sicaklar--yeni-urun"
+          "id": "ara-sicaklar--yeni-urun",
+          "image": "images/meyhane-klasigi-qr1229.jpg"
         }
       ],
       "layout": "list",
@@ -551,7 +564,7 @@
           "allergens": [],
           "traceWarning": "",
           "id": "salatalar--yesil-salata",
-          "image": "images/yesil-salata-mvjocnbv.jpg"
+          "image": "images/yesil-salata-qr1229.jpg"
         },
         {
           "name": "Gavurdağı Salata",
@@ -564,7 +577,7 @@
           ],
           "traceWarning": "",
           "id": "salatalar--gavurdagi-salata",
-          "image": "images/gavurdagi-salata-mvjocwff.jpg"
+          "image": "images/gavurdagi-salata-qr1229.jpg"
         },
         {
           "name": "Avokado Salata",
@@ -575,7 +588,7 @@
           "allergens": [],
           "traceWarning": "",
           "id": "salatalar--avokado-salata",
-          "image": "images/avokado-salata-mvjod2ba.jpg"
+          "image": "images/avokado-salata-qr1229.jpg"
         },
         {
           "name": "Domates Salatası",
@@ -586,7 +599,7 @@
           "allergens": [],
           "traceWarning": "",
           "id": "salatalar--domates-salatasi",
-          "image": "images/domates-salatasi-mvjod7t9.jpg"
+          "image": "images/domates-salatasi-qr1229.jpg"
         },
         {
           "name": "Peynirli Roka Salata",
@@ -598,7 +611,8 @@
             "milk"
           ],
           "traceWarning": "",
-          "id": "salatalar--peynirli-roka-salata"
+          "id": "salatalar--peynirli-roka-salata",
+          "image": "images/peynirli-roka-salata-qr1229.jpg"
         }
       ],
       "layout": "list",
@@ -617,7 +631,8 @@
           "calorieEstimated": true,
           "allergens": [],
           "traceWarning": "",
-          "id": "ana-yemekler--kuzu-sis"
+          "id": "ana-yemekler--kuzu-sis",
+          "image": "images/kuzu-sis-qr1229.jpg"
         },
         {
           "name": "Kuzu Pirzola",
@@ -628,7 +643,7 @@
           "allergens": [],
           "traceWarning": "",
           "id": "ana-yemekler--kuzu-pirzola",
-          "image": "images/kuzu-pirzola-mvjoed3t.jpg"
+          "image": "images/kuzu-pirzola-qr1229.jpg"
         },
         {
           "name": "Zırh Kıyma Kebabı",
@@ -638,7 +653,8 @@
           "calorieEstimated": true,
           "allergens": [],
           "traceWarning": "",
-          "id": "ana-yemekler--zirh-kiyma-kebabi"
+          "id": "ana-yemekler--zirh-kiyma-kebabi",
+          "image": "images/zirh-kiyma-kebabi-qr1229.jpg"
         },
         {
           "name": "Dana Bonfile",
@@ -649,7 +665,7 @@
           "allergens": [],
           "traceWarning": "",
           "id": "ana-yemekler--dana-bonfile",
-          "image": "images/dana-bonfile-mvjoeicv.jpg"
+          "image": "images/dana-bonfile-qr1229.jpg"
         },
         {
           "name": "Tavuk Kanat",
@@ -669,7 +685,8 @@
           "calorieEstimated": true,
           "allergens": [],
           "traceWarning": "",
-          "id": "ana-yemekler--tavuk-sis"
+          "id": "ana-yemekler--tavuk-sis",
+          "image": "images/tavuk-sis-qr1229.jpg"
         },
         {
           "name": "Levrek",
@@ -704,7 +721,8 @@
             "sesame"
           ],
           "traceWarning": "",
-          "id": "tatlilar--leblebili-sicak-helva"
+          "id": "tatlilar--leblebili-sicak-helva",
+          "image": "images/leblebili-sicak-helva-qr1229.jpg"
         },
         {
           "name": "Fıstıklı İrmik Helvası",
@@ -719,7 +737,8 @@
             "sesame"
           ],
           "traceWarning": "",
-          "id": "tatlilar--fistikli-irmik-helvasi"
+          "id": "tatlilar--fistikli-irmik-helvasi",
+          "image": "images/fistikli-irmik-helvasi-qr1229.jpg"
         },
         {
           "name": "Mevsim Meyveleri",
