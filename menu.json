@@ -750,6 +750,18 @@
           "traceWarning": "",
           "id": "tatlilar--mevsim-meyveleri",
           "image": "images/mevsim-meyveleri-mvjoetnc.jpg"
+        },
+        {
+          "name": "Tuzlu Karamelli Kazandibi",
+          "price": "",
+          "description": "",
+          "allergens": [
+            "milk"
+          ],
+          "traceWarning": "",
+          "id": "tatlilar--tuzlu-karamelli-kazandibi",
+          "image": "images/tuzlu-karamelli-kazandibi-qr1230.jpg",
+          "hidden": true
         }
       ],
       "layout": "list",
