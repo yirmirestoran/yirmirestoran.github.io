@@ -33,112 +33,6 @@
   },
   "categories": [
     {
-      "id": "yilbasi-menusu",
-      "title": "Yılbaşı Menüsü",
-      "subtitle": "31 Aralık akşamına özel. Yeni yıla birlikte girelim.",
-      "layout": "list",
-      "from": "2026-12-24T00:00",
-      "to": "2027-01-01T04:00",
-      "items": [
-        {
-          "name": "Tuzda Pişmiş Kişniş Tohumlu Kürdan Palamut",
-          "price": "",
-          "description": "Karşılama",
-          "id": "yilbasi-menusu--tuzda-pismis-kisnis-tohumlu-kurdan-palamut"
-        },
-        {
-          "name": "Shot Aslan Sütü",
-          "price": "",
-          "description": "Karşılama · ya da Nar ve Hibiskus Şerbeti",
-          "id": "yilbasi-menusu--shot-aslan-sutu"
-        },
-        {
-          "name": "Ballı Lor Peyniri",
-          "price": "",
-          "description": "Başlangıç · Bal, yeşillikler, tuz",
-          "id": "yilbasi-menusu--balli-lor-peyniri"
-        },
-        {
-          "name": "Ezine ve Tulum Peyniri",
-          "price": "",
-          "description": "Başlangıç · Küp",
-          "id": "yilbasi-menusu--ezine-ve-tulum-peyniri"
-        },
-        {
-          "name": "Bruschetta",
-          "price": "",
-          "description": "Başlangıç · Trüflü humus, mantar duxelle",
-          "id": "yilbasi-menusu--bruschetta"
-        },
-        {
-          "name": "Zencefilli Fava",
-          "price": "",
-          "description": "Meze · Limon havyarı",
-          "id": "yilbasi-menusu--zencefilli-fava"
-        },
-        {
-          "name": "Köz Biber Ezmesi",
-          "price": "",
-          "description": "Meze · Fındık chimichurri, acılı grissini",
-          "id": "yilbasi-menusu--koz-biber-ezmesi"
-        },
-        {
-          "name": "Yoğurtlu Köz Patlıcan",
-          "price": "",
-          "description": "Meze · Kimyon yağı, peynir cipsi",
-          "id": "yilbasi-menusu--yogurtlu-koz-patlican"
-        },
-        {
-          "name": "Confit Pancar",
-          "price": "",
-          "description": "Meze · Labneli pancar kreması, ayva reçeli",
-          "id": "yilbasi-menusu--confit-pancar"
-        },
-        {
-          "name": "Mantar Borani",
-          "price": "",
-          "description": "Meze · Fesleğenli yoğurt, isli susam",
-          "id": "yilbasi-menusu--mantar-borani"
-        },
-        {
-          "name": "Zeytinyağlı Enginar",
-          "price": "",
-          "description": "Meze · Narenciye sos",
-          "id": "yilbasi-menusu--zeytinyagli-enginar"
-        },
-        {
-          "name": "Peynirli Roka Salatası",
-          "price": "",
-          "description": "Salata · Çoban peyniri, roka kreması",
-          "id": "yilbasi-menusu--peynirli-roka-salatasi"
-        },
-        {
-          "name": "İspanyol Böreği Empanada",
-          "price": "",
-          "description": "Ara sıcak · Chimichurri sos ile",
-          "id": "yilbasi-menusu--ispanyol-boregi-empanada"
-        },
-        {
-          "name": "Dana Brisket",
-          "price": "",
-          "description": "Ana yemek · Kestaneli patates kreması, sotelenmiş mevsim sebzeleri, jus sos",
-          "id": "yilbasi-menusu--dana-brisket"
-        },
-        {
-          "name": "Tuzlu Karamelli Kazandibi",
-          "price": "",
-          "description": "Tatlı",
-          "id": "yilbasi-menusu--tuzlu-karamelli-kazandibi"
-        },
-        {
-          "name": "İçecek seçeneği",
-          "price": "",
-          "description": "1 kadeh rakı ya da 1 kadeh şarap ya da 1 şişe bira ya da meşrubat · Çerez ve meyve ikramımızdır",
-          "id": "yilbasi-menusu--icecek-secenegi"
-        }
-      ]
-    },
-    {
       "id": "mezeler",
       "title": "Mezeler",
       "subtitle": "Ege'nin bereketi, mevsimin en taze halleri.",
@@ -944,7 +838,7 @@
       "items": [
         {
           "name": "Yeni Seri 35 Cl",
-          "price": "1.600 TL",
+          "price": "1.750 TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -955,7 +849,7 @@
         },
         {
           "name": "Yeni Seri 50 Cl",
-          "price": "2.100 TL",
+          "price": "2.250TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -966,7 +860,7 @@
         },
         {
           "name": "Tekirdağ Yaş Üzüm 35 Cl",
-          "price": "1.550 TL",
+          "price": "1.750 TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -977,7 +871,7 @@
         },
         {
           "name": "Beylerbeyi Göbek 20 Cl",
-          "price": "1.175 TL",
+          "price": "1.325 TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -988,7 +882,7 @@
         },
         {
           "name": "Beylerbeyi Göbek 35 Cl ",
-          "price": "1.750 TL ",
+          "price": "1.900TL ",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -999,7 +893,7 @@
         },
         {
           "name": "Beylerbeyi Göbek 50 Cl ",
-          "price": "2.275 TL",
+          "price": "2.425 TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1010,7 +904,7 @@
         },
         {
           "name": "Beylerbeyi Göbek 70 CL ",
-          "price": "3.100 TL ",
+          "price": "3.250 TL ",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1021,7 +915,7 @@
         },
         {
           "name": "Sarı Zeybek 20 Cl ",
-          "price": "1.275 TL",
+          "price": "1.375TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1032,7 +926,7 @@
         },
         {
           "name": "Sarı Zeybek 35 Cl ",
-          "price": "2.000",
+          "price": "2.150",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1043,7 +937,7 @@
         },
         {
           "name": "Sarı Zeybek 50 Cl ",
-          "price": "2.475 TL",
+          "price": "2.625 TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1054,7 +948,7 @@
         },
         {
           "name": "Sarı Zeybek 70 CL ",
-          "price": "3.400 TL",
+          "price": "3.550TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1065,7 +959,7 @@
         },
         {
           "name": "Efe Gold 20 Cl ",
-          "price": "1.150 TL",
+          "price": "1.275 TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1076,7 +970,7 @@
         },
         {
           "name": "Efe Gold 35 Cl ",
-          "price": "1.700",
+          "price": "1.850 TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1087,7 +981,7 @@
         },
         {
           "name": "Efe Gold 50 Cl ",
-          "price": "2.100 TL",
+          "price": "2.250 TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1098,7 +992,7 @@
         },
         {
           "name": "Efe Gold 70 CL ",
-          "price": "2.850 TL",
+          "price": "3.000 TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1109,7 +1003,7 @@
         },
         {
           "name": "Mercan Göbek 35 Cl ",
-          "price": "1.850 TL",
+          "price": "2.000 TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1120,7 +1014,7 @@
         },
         {
           "name": "Mercan Göbek 50 Cl ",
-          "price": "2.400 TL",
+          "price": "2.550 TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1131,7 +1025,7 @@
         },
         {
           "name": "Mercan Göbek 70 CL ",
-          "price": "3.000",
+          "price": "3.175",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1139,17 +1033,6 @@
           "traceWarning": "",
           "id": "raki--yeni-urun-18",
           "image": "images/mercan-gobek-70-cl-mwxzgc1t.jpg"
-        },
-        {
-          "name": "Beylerbeyi Terra Gold 35 Cl ",
-          "price": "1.400 TL",
-          "description": "",
-          "calories": "",
-          "calorieEstimated": true,
-          "allergens": [],
-          "traceWarning": "",
-          "id": "raki--yeni-urun-19",
-          "image": "images/beylerbeyi-terra-gold-35-cl-mwxzgs2s.jpg"
         },
         {
           "name": "Tek Rakı ",
