@@ -1165,6 +1165,16 @@
           "allergens": [],
           "traceWarning": "",
           "id": "sarap--yeni-urun-15"
+        },
+        {
+          "name": "Hanchalar Chardonnay",
+          "price": "1.700 TL",
+          "description": "",
+          "calories": "",
+          "calorieEstimated": true,
+          "allergens": [],
+          "traceWarning": "",
+          "id": "sarap--yeni-urun-2"
         }
       ],
       "cover": "images/kapak-sarap-mwxznarp.jpg"
