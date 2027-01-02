@@ -1097,18 +1097,6 @@
           "image": "images/nodus-chardonnay-75-cl-mwxzqno1.jpg"
         },
         {
-          "name": "Hanchalar Syrah Fıçılı 75 CL ",
-          "price": "2.400 TL",
-          "description": "",
-          "calories": "",
-          "calorieEstimated": true,
-          "allergens": [],
-          "traceWarning": "",
-          "id": "sarap--yeni-urun-2",
-          "image": "images/hanchalar-syrah-ficili-75-cl-mwxznv5k.jpg",
-          "hidden": true
-        },
-        {
           "name": "Artı Sauvignon Blanc 75 CL ",
           "price": "2.000 TL",
           "description": "",
@@ -1131,28 +1119,6 @@
           "id": "sarap--yeni-urun-6"
         },
         {
-          "name": "Sarafin Öküzgözü 75 CL ",
-          "price": "3.500 TL",
-          "description": "",
-          "calories": "",
-          "calorieEstimated": true,
-          "allergens": [],
-          "traceWarning": "",
-          "id": "sarap--yeni-urun-7",
-          "hidden": true
-        },
-        {
-          "name": "L Cabarnet Merlot 75 CL ",
-          "price": "3.500 TL",
-          "description": "",
-          "calories": "",
-          "calorieEstimated": true,
-          "allergens": [],
-          "traceWarning": "",
-          "id": "sarap--yeni-urun-8",
-          "hidden": true
-        },
-        {
           "name": "Vinis Beyaz 75 CL ",
           "price": "1.400 TL",
           "description": "",
@@ -1171,17 +1137,6 @@
           "allergens": [],
           "traceWarning": "",
           "id": "sarap--yeni-urun-10"
-        },
-        {
-          "name": "Meandros 75 CL ",
-          "price": "4.000 TL",
-          "description": "",
-          "calories": "",
-          "calorieEstimated": true,
-          "allergens": [],
-          "traceWarning": "",
-          "id": "sarap--yeni-urun-11",
-          "hidden": true
         },
         {
           "name": "Hanchalar öküzgözü syrah",
