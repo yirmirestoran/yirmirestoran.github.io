@@ -1065,7 +1065,7 @@
       "items": [
         {
           "name": "Hanchalar Rose 75 CL",
-          "price": "1.500 TL",
+          "price": "1.700 TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1075,20 +1075,8 @@
           "image": "images/hanchalar-rose-75-cl-mwxznl84.jpg"
         },
         {
-          "name": "Hanchalar Syrah Fıçılı 75 CL ",
-          "price": "2.400 TL",
-          "description": "",
-          "calories": "",
-          "calorieEstimated": true,
-          "allergens": [],
-          "traceWarning": "",
-          "id": "sarap--yeni-urun-2",
-          "image": "images/hanchalar-syrah-ficili-75-cl-mwxznv5k.jpg",
-          "hidden": true
-        },
-        {
           "name": "Hanchalar 9 Tat 50 CL",
-          "price": "1.500 Tl",
+          "price": "1.700 Tl",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1107,6 +1095,18 @@
           "traceWarning": "",
           "id": "sarap--yeni-urun-4",
           "image": "images/nodus-chardonnay-75-cl-mwxzqno1.jpg"
+        },
+        {
+          "name": "Hanchalar Syrah Fıçılı 75 CL ",
+          "price": "2.400 TL",
+          "description": "",
+          "calories": "",
+          "calorieEstimated": true,
+          "allergens": [],
+          "traceWarning": "",
+          "id": "sarap--yeni-urun-2",
+          "image": "images/hanchalar-syrah-ficili-75-cl-mwxznv5k.jpg",
+          "hidden": true
         },
         {
           "name": "Artı Sauvignon Blanc 75 CL ",
@@ -1154,7 +1154,7 @@
         },
         {
           "name": "Vinis Beyaz 75 CL ",
-          "price": "2.000 TL",
+          "price": "1.400 TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1164,7 +1164,7 @@
         },
         {
           "name": "Vinis Rose 75 CL ",
-          "price": "1.250 TL",
+          "price": "1.400 TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1185,7 +1185,7 @@
         },
         {
           "name": "Hanchalar öküzgözü syrah",
-          "price": "1.500 TL",
+          "price": "1.700 TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1195,7 +1195,7 @@
         },
         {
           "name": "Hanchalar çal karası ",
-          "price": "1.500 TL ",
+          "price": "1.700 TL ",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
@@ -1205,7 +1205,7 @@
         },
         {
           "name": "Vinis öküzgözü syrah ",
-          "price": "1.250 TL",
+          "price": "1.400 TL",
           "description": "",
           "calories": "",
           "calorieEstimated": true,
